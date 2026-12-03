@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/es/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/download/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/download/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/descargar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/download/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/es/descargar/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/download/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/descargar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/download/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/games/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/juegos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/games/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/es/juegos/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/juegos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/games/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/learn/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/learn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/aprende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/learn/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/es/aprende/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpeakentertainment.github.io/LazyEngine/learn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://xpeakentertainment.github.io/LazyEngine/es/aprende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpeakentertainment.github.io/LazyEngine/learn/"/>
+  </url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/plataformas.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/aventura.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/naves.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/rompebloques.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/corredor.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/laberinto.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/plataformas3d.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://xpeakentertainment.github.io/LazyEngine/play/explorador.html</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+</urlset>
